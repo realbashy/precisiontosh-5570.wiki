@@ -1,0 +1,2 @@
+On macOS, there’s no support for NVIDIA GPUs, as support for their Web Drivers was dropped in High Sierra and native support was dropped in Big Sur. However, a driver released by [nullmoth](../../../nullmoth) ([nvidia-macos-driver](../../../nullmoth/nvidia-macos-driver)) adds back support for newer GPUs. 
+The internal display—and all external displays connected over USB-C and Thunderbolt—are wired to the Iris X<sup>e</sup> chip. For this, we can add `nmhybrid=1` to the boot args.
