@@ -12,7 +12,10 @@ Follow these simple steps before booting for the first time:
 3. Choose Option **3** (`Generate SMBIOS`).
 4. Type `MacBookPro16,2` and press <kbd>Enter</kbd>.
 
-Insert into `EFI/OC/config.plist` (if selecting the config didn‘t work)
+---
+
+### Insert into `EFI/OC/config.plist` (if selecting the config didn‘t work)
+
 Open `EFI/OC/config.plist` with **ProperTree** (or any text/plist editor) and navigate to `PlatformInfo -> Generic`:
 * **SystemProductName**: `MacBookPro16,2` (already set)
 * **SystemSerialNumber**: Paste the generated `Serial`
